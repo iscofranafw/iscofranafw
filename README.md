@@ -9,9 +9,3 @@ I build AI that runs in production, not just in notebooks.
 - 🌐 Portfolio: https://shazraz.my.id
 - 💬 Ask me about Python, Data Analysis, Machine Learning, and AI
 - 📫 Reach me via LinkedIn or Email
-
-<p align="left">
-<a href="https://github.com/iscofranafw">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=iscofranafw&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-</a>
-</p>
